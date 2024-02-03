@@ -7,7 +7,7 @@ SeeHouse is an e-commerce backend application that provides all the materials, e
 > # About E-commerce:
 E-commerce, short for electronic commerce, refers to the buying and selling of goods and services over the internet. It involves the exchange of products and services between businesses, consumers, or both through online platforms. E-commerce transactions can include the online purchase of physical goods, digital products, or services.
 
-![Loading picture](https://th.bing.com/th/id/R.ba580850eba644ae01bea79d763bbb9b?rik=AwP0NPvIt81ETw&pid=ImgRaw&r=0)
+![Loading picture](https://github.com/mdshahadothosen2001/repo.db/blob/main/db/SeeHouse/e-commerce.PNG)
 
 Key components of e-commerce include online shopping websites, electronic payments, and various online marketplaces. The transactions can take place through different channels such as websites, mobile apps, or other online platforms. E-commerce has become increasingly popular due to its convenience, accessibility, and the ability to reach a global audience. It encompasses various models, including business-to-consumer (B2C), business-to-business (B2B), and consumer-to-consumer (C2C) transactions.
 
@@ -16,7 +16,7 @@ A backend application, often referred to as the backend or server-side, is the p
 
 In the context of an e-commerce application like SeeHouse, the backend application would provide all the necessary APIs (Application Programming Interfaces) that enable communication between the frontend (user interface) and the server. These APIs serve as a bridge, allowing the frontend to request and send data to the backend.
 
-![Loading picture](https://plopdo.com/wp-content/uploads/2021/11/Frontend-vs-Backend.png)
+![Loading picture](https://github.com/mdshahadothosen2001/repo.db/blob/main/db/SeeHouse/backend.PNG)
 
 Additionally, the backend application would manage the database, storing and retrieving data as needed. This includes storing information about products, user accounts, transactions, and other relevant data. The backend ensures data integrity, security, and efficient handling of requests from the frontend.
 
