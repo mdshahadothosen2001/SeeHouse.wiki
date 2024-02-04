@@ -78,6 +78,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ***
 
 > # Customer APIs Access:
+Anyone can register to SeeHouse as a customer for purchasing product and service from SeeHouse.
 1. Registration API with POST method : `localhost/customer/register/`
 ```bash
 {
@@ -89,6 +90,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 }
 ```
 2. Token API with POST Method : `localhost/customer/token/`
+After creating customer account obtain Token by this API for authentication. When customer want to login and click login page then used this login API before token API used.
 ```bash
 {
     "phone_number":"...",
@@ -96,6 +98,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 }
 ```
 3. Refresh Token API with POST Method : `localhost/customer/token/refresh/`
+After token valid timeout can obtain token by refreshing token.
 ```bash
 {
     "refresh":"..."
@@ -103,10 +106,11 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ```
 
 4. Customer Login API with GET Method: `localhost/customer/login/`
- 
+Authenticate with token which obtain with token API. When customer want to login and click login page then used this login API after token API used.
 
 > # Vendor APIs Access:
 1. Registration API with POST Method : `localhost/vendor/register/`
+Anyone can create account as vendor for selling their products and services to customer at SeeHouse platform.
 ```bash
 {
     "first_name":"...",
@@ -118,6 +122,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 }
 ```
 2. Token API with POST Method : `localhost/vendor/token/`
+This API want to use for obtain token. When vendor want to login and click login page then used this login API before token API used.
 ```bash
 {
     "phone_number":"...",
@@ -125,6 +130,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 }
 ```
 3. Refresh Token API with POST Method : `localhost/vendor/token/refresh/`
+This API want to use for obtain token by refresh token when access token is timeout.
 ```bash
 {
     "refresh":"..."
@@ -132,10 +138,13 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ```
 
 4. vendor Login API with GET Method: `localhost/vendor/login/`
+Authenticate with Token. When vendor want to login and click login page then used this login API after token API used.
 
 5. Service list API with GET Method : `localhost/vendor/service/`
+See all service at this API. Display all service at home page in SeeHouse platform for customer can easily select needed service from this showing service.
 
 6. Creating New shop with POST Method : `localhost/vendor/service/create/`
+Vendor can create service when they are authenticated. When vendor created their account at SeeHouse then create exact one shop as Seller or others option have in SeeHouse platform.
 
 ```bash
 {
@@ -150,6 +159,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ```
 
 7. Updating Shop data with PATCH method: `localhost/vendor/service/update/`
+Vendor can update their shop information that means service information. When vendor authenticated and stay their profile page then click update shop and then vendor can update their shop information that situation used this service update API.
 
 ```bash
 {
@@ -163,8 +173,10 @@ JWTs are stateless, meaning the server doesn't need to store session information
 > # Product APIs Access:
 
 1. Product Category list API with GET Method : `localhost/product/category/`
+For take category list. We can use this API at menu where display all category list.
 
 2. Product Subcategory list API with GET Method with category ID : `localhost/product/category/subcategory/`
+For take subcategory list. We can use this API at menu where display all subcategory list when click category. 
 ```bash
 {
     "category_id":1
@@ -172,6 +184,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ```
 
 3. Product list API with GET Method with subcategory ID : `localhost/product/`
+Everyone can see Product list either authenticated or not. Display all products at Home page in SeeHouse Platform. 
 ```bash
 {
     "subcategory_id":1
