@@ -1,8 +1,8 @@
-## Welcome to the 'SeeHouse' project wiki!
+## Welcome to the `SeeHouse` project wiki!
 >
 
-_**About 'SeeHouse' project:**_ <br/>
-SeeHouse is an e-commerce backend application that provides all the materials, equipment, and employs various professionals (sellers, designers, workers, etc.) for home construction.
+_**About `SeeHouse` project:**_ <br/>
+`SeeHouse` is an e-commerce backend application that provides all the materials, equipment, and employs various professionals (sellers, designers, workers, etc.) for home construction.
 
 > # About E-commerce:
 E-commerce, short for electronic commerce, refers to the buying and selling of goods and services over the internet. It involves the exchange of products and services between businesses, consumers, or both through online platforms. E-commerce transactions can include the online purchase of physical goods, digital products, or services.
@@ -73,7 +73,7 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ***
 
 
-# SeeHouse APIs Detail
+# `SeeHouse APIs Detail`
 
 ***
 
