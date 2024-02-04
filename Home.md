@@ -78,8 +78,11 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ***
 
 > # Customer APIs Access:
-Anyone can register to SeeHouse as a customer for purchasing product and service from SeeHouse.
-1. Registration API with POST method : `localhost/customer/register/`
+
+1. Registration API with POST method : `localhost/customer/register/` <br>
+Allows anyone to register as a customer on SeeHouse. <br/>
+Must Required parameters: `phone_number, email, password`.<br/>
+Optional Required parameters: `first_name, last_name`.
 ```bash
 {
     "first_name":"...",
@@ -89,28 +92,33 @@ Anyone can register to SeeHouse as a customer for purchasing product and service
     "password":"..."
 }
 ```
-2. Token API with POST Method : `localhost/customer/token/`
-After creating customer account obtain Token by this API for authentication. When customer want to login and click login page then used this login API before token API used.
+
+2. Token API with POST Method : `localhost/customer/token/`<br/>
+After creating customer account obtain Token by this API for authentication. When customer want to login and click login page then used this login API before token API used.<br/>
+Must Required parameters: `phone_number, password`.<br/>
 ```bash
 {
     "phone_number":"...",
     "password":"..."
 }
 ```
-3. Refresh Token API with POST Method : `localhost/customer/token/refresh/`
+3. Refresh Token API with POST Method : `localhost/customer/token/refresh/`<br/>
 After token valid timeout can obtain token by refreshing token.
+Must Required parameters: `refresh`.<br/>
 ```bash
 {
     "refresh":"..."
 }
 ```
 
-4. Customer Login API with GET Method: `localhost/customer/login/`
-Authenticate with token which obtain with token API. When customer want to login and click login page then used this login API after token API used.
+4. Customer Login API with GET Method: `localhost/customer/login/`<br/>
+Authenticate with token which obtain with token API. When customer want to login and click login page then used this login API after token API used.<br/>
 
 > # Vendor APIs Access:
-1. Registration API with POST Method : `localhost/vendor/register/`
-Anyone can create account as vendor for selling their products and services to customer at SeeHouse platform.
+1. Registration API with POST Method : `localhost/vendor/register/`<br/>
+Anyone can create account as vendor for selling their products and services to customer at SeeHouse platform.<br/>
+Must Required parameters: `phone_number, email, password`.<br/>
+Optional Required parameters: `first_name, last_name, tin_number`.
 ```bash
 {
     "first_name":"...",
@@ -121,30 +129,34 @@ Anyone can create account as vendor for selling their products and services to c
     "password":"..."
 }
 ```
-2. Token API with POST Method : `localhost/vendor/token/`
-This API want to use for obtain token. When vendor want to login and click login page then used this login API before token API used.
+2. Token API with POST Method : `localhost/vendor/token/`<br/>
+This API want to use for obtain token. When vendor want to login and click login page then used this login API before token API used.<br/>
+Must Required parameters: `phone_number, password`.<br/>
 ```bash
 {
     "phone_number":"...",
     "password":"..."
 }
 ```
-3. Refresh Token API with POST Method : `localhost/vendor/token/refresh/`
-This API want to use for obtain token by refresh token when access token is timeout.
+3. Refresh Token API with POST Method : `localhost/vendor/token/refresh/`<br/>
+This API want to use for obtain token by refresh token when access token is timeout.<br/>
+Must Required parameters: `refresh`.<br/>
 ```bash
 {
     "refresh":"..."
 }
 ```
 
-4. vendor Login API with GET Method: `localhost/vendor/login/`
+4. vendor Login API with GET Method: `localhost/vendor/login/`<br/>
 Authenticate with Token. When vendor want to login and click login page then used this login API after token API used.
 
-5. Service list API with GET Method : `localhost/vendor/service/`
+5. Service list API with GET Method : `localhost/vendor/service/`<br/>
 See all service at this API. Display all service at home page in SeeHouse platform for customer can easily select needed service from this showing service.
 
-6. Creating New shop with POST Method : `localhost/vendor/service/create/`
-Vendor can create service when they are authenticated. When vendor created their account at SeeHouse then create exact one shop as Seller or others option have in SeeHouse platform.
+6. Creating New shop with POST Method : `localhost/vendor/service/create/`<br/>
+Vendor can create service when they are authenticated. When vendor created their account at SeeHouse then create exact one shop as Seller or others option have in SeeHouse platform.<br/>
+Must Required parameters: `shop_name, shop_number, shop_type, service_started`.<br/>
+Optional Required parameters: `shop_title, fields, about`.
 
 ```bash
 {
@@ -158,8 +170,11 @@ Vendor can create service when they are authenticated. When vendor created their
 }
 ```
 
-7. Updating Shop data with PATCH method: `localhost/vendor/service/update/`
-Vendor can update their shop information that means service information. When vendor authenticated and stay their profile page then click update shop and then vendor can update their shop information that situation used this service update API.
+7. Updating Shop data with PATCH method: `localhost/vendor/service/update/`<br/>
+Allows vendors to update their shop or service information.
+Vendor can update their shop information that means service information. When vendor authenticated and stay their profile page then click update shop and then vendor can update their shop information that situation used this service update API.<br/>
+Optional Required parameters: `shop_title, fields, about, delivery_days`.<br/>
+Can possible update one or two or all values. 
 
 ```bash
 {
@@ -172,19 +187,21 @@ Vendor can update their shop information that means service information. When ve
 
 > # Product APIs Access:
 
-1. Product Category list API with GET Method : `localhost/product/category/`
-For take category list. We can use this API at menu where display all category list.
+1. Product Category list API with GET Method : `localhost/product/category/`<br/>
+Retrieves a list of product categories for menu display. list.<br/>
 
-2. Product Subcategory list API with GET Method with category ID : `localhost/product/category/subcategory/`
-For take subcategory list. We can use this API at menu where display all subcategory list when click category. 
+2. Product Subcategory list API with GET Method with category ID : `localhost/product/category/subcategory/`<br/>
+Retrieves a list of subcategories for a given category when a user clicks on it. <br/>
+Must Required parameters: `category_id`.<br/>
 ```bash
 {
     "category_id":1
 }
 ```
 
-3. Product list API with GET Method with subcategory ID : `localhost/product/`
-Everyone can see Product list either authenticated or not. Display all products at Home page in SeeHouse Platform. 
+3. Product list API with GET Method with subcategory ID : `localhost/product/`<br/>
+Displays a list of products for everyone, authenticated or not, on the SeeHouse platform. <br/>
+Must Required parameters: `subcategory_id`.<br/>
 ```bash
 {
     "subcategory_id":1
