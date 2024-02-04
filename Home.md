@@ -101,6 +101,8 @@ JWTs are stateless, meaning the server doesn't need to store session information
     "refresh":"..."
 }
 ```
+
+4. Customer Login API with GET Method: `localhost/customer/login/`
  
 
 > # Vendor APIs Access:
@@ -128,9 +130,12 @@ JWTs are stateless, meaning the server doesn't need to store session information
     "refresh":"..."
 }
 ```
-4. Service list API with GET Method : `localhost/vendor/service/`
 
-5. Creating New shop with POST Method : `localhost/vendor/service/create/`
+4. vendor Login API with GET Method: `localhost/vendor/login/`
+
+5. Service list API with GET Method : `localhost/vendor/service/`
+
+6. Creating New shop with POST Method : `localhost/vendor/service/create/`
 
 ```bash
 {
@@ -141,6 +146,17 @@ JWTs are stateless, meaning the server doesn't need to store session information
             "fields":"...",
             "about":"...",
             "service_started":"YY-MM-DD"
+}
+```
+
+7. Updating Shop data with PATCH method: `localhost/vendor/service/update/`
+
+```bash
+{
+            "shop_title":"...",
+            "fields":"...",
+            "about":"...",
+            "delivery_days":5
 }
 ```
 
