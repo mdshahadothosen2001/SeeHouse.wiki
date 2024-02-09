@@ -81,8 +81,8 @@ JWTs are stateless, meaning the server doesn't need to store session information
 
 1. Registration API with POST method : `localhost/customer/register/` <br>
 Allows anyone to register as a customer on SeeHouse. <br/>
-Must Required parameters: `phone_number, email, password`.<br/>
-Optional Required parameters: `first_name, last_name`.
+Must Required parameters: `phone_number`, `email`, `password`.<br/>
+Optional Required parameters: `first_name`, `last_name`.
 ```bash
 {
     "first_name":"...",
@@ -95,7 +95,7 @@ Optional Required parameters: `first_name, last_name`.
 
 2. Token API with POST Method : `localhost/customer/token/`<br/>
 After creating customer account obtain Token by this API for authentication. When customer want to login and click login page then used this login API before token API used.<br/>
-Must Required parameters: `phone_number, password`.<br/>
+Must Required parameters: `phone_number`, `password`.<br/>
 ```bash
 {
     "phone_number":"...",
@@ -117,8 +117,8 @@ Authenticate with token which obtain with token API. When customer want to login
 > # Vendor APIs Access:
 1. Registration API with POST Method : `localhost/vendor/register/`<br/>
 Anyone can create account as vendor for selling their products and services to customer at SeeHouse platform.<br/>
-Must Required parameters: `phone_number, email, password`.<br/>
-Optional Required parameters: `first_name, last_name, tin_number`.
+Must Required parameters: `phone_number`, `email, `password`.<br/>
+Optional Required parameters: `first_name`, `last_name`, `tin_number`.
 ```bash
 {
     "first_name":"...",
@@ -131,7 +131,7 @@ Optional Required parameters: `first_name, last_name, tin_number`.
 ```
 2. Token API with POST Method : `localhost/vendor/token/`<br/>
 This API want to use for obtain token. When vendor want to login and click login page then used this login API before token API used.<br/>
-Must Required parameters: `phone_number, password`.<br/>
+Must Required parameters: `phone_number`, `password`.<br/>
 ```bash
 {
     "phone_number":"...",
@@ -155,8 +155,8 @@ See all service at this API. Display all service at home page in SeeHouse platfo
 
 6. Creating New shop with POST Method : `localhost/vendor/service/create/`<br/>
 Vendor can create service when they are authenticated. When vendor created their account at SeeHouse then create exact one shop as Seller or others option have in SeeHouse platform.<br/>
-Must Required parameters: `shop_name, shop_number, shop_type, service_started`.<br/>
-Optional Required parameters: `shop_title, fields, about`.
+Must Required parameters: `shop_name`, `shop_number`, `shop_type`, `service_started`.<br/>
+Optional Required parameters: `shop_title`, `fields`, `about`.
 
 ```bash
 {
@@ -173,7 +173,7 @@ Optional Required parameters: `shop_title, fields, about`.
 7. Updating Shop data with PATCH method: `localhost/vendor/service/update/`<br/>
 Allows vendors to update their shop or service information.
 Vendor can update their shop information that means service information. When vendor authenticated and stay their profile page then click update shop and then vendor can update their shop information that situation used this service update API.<br/>
-Optional Required parameters: `shop_title, fields, about, delivery_days`.<br/>
+Optional Required parameters: `shop_title`, `fields`, `about`, `delivery_days`.<br/>
 Can possible update one or two or all values. 
 
 ```bash
@@ -220,13 +220,15 @@ Must Required parameters: `shop_name`, `product_name`, `product_code`, `subcateg
             "stock":...,
             "price":...
 }
+```
 
----
-**SeeHouse API Documentation**
 
-For more information and detailed documentation about SeeHouse APIs, please visit the sidebar.
 
-If you have any questions, concerns, or feedback, please contact.
+_**SeeHouse API Documentation**_
 
-© 2024 SeeHouse. All rights reserved.
----
+_For more information and detailed documentation about SeeHouse APIs, please visit the sidebar._
+
+_If you have any questions, concerns, or feedback, please contact._
+
+_© 2024 SeeHouse. All rights reserved._
+
