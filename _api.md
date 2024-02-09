@@ -105,3 +105,15 @@
     "subcategory_id":1
 }
 ```
+4. New Product Creating API with POST Method : `localhost/product/create/`
+```bash
+{
+            "shop_name":"....",
+            "product_name":"...",
+            "product_code":"...2",
+            "subcategory_name":"...",
+            "description":"...",
+            "stock":...,
+            "price":...
+}
+```
