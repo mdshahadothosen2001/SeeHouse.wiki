@@ -207,7 +207,19 @@ Must Required parameters: `subcategory_id`.<br/>
     "subcategory_id":1
 }
 ```
-
+4. New Product creating API with POST Method : `localhost/product/create/`<br/>
+Vendor can create new product for their shop with product detail. Vendor can write shop name and product subcategory using lower or upper case.<br/>
+Must Required parameters: `shop_name`, `product_name`, `product_code`, `subcategory_name`, `description`, `stock`, `price`.<br/>
+```bash
+{
+            "shop_name":"....",
+            "product_name":"...",
+            "product_code":"...2",
+            "subcategory_name":"...",
+            "description":"...",
+            "stock":...,
+            "price":...
+}
 
 ---
 **SeeHouse API Documentation**
