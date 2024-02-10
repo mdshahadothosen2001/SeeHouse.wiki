@@ -222,6 +222,21 @@ Must Required parameters: `shop_name` , `product_name` , `product_code` , `subca
             "price":...
 }
 ```
+5. Product update API with PATCH Method with product ID : `localhost/product/update/`<br/>
+Vendor update their shop product detail if needed. When product price is updated or stock is updated or rating is increased then vendor should change product detail with product id.
+Must Required parameters: `id`.
+Optional Required parameters: `description` , `stock` , `price` , `rating` , `is_active` .
+Vendor can change any one or selected some from option required parameters.
+```bash
+{
+    "id":1,
+    "description":"...",
+    "stock":...,
+    "price":...,
+    "rating":...,
+    "is_active":"..."
+}
+```
 
 
 
