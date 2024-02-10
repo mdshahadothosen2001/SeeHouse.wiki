@@ -117,3 +117,14 @@
             "price":...
 }
 ```
+5. Product update API with PATCH Method with product ID : `localhost/product/update/`
+```bash
+{
+    "id":1,
+    "description":"...",
+    "stock":...,
+    "price":...,
+    "rating":...,
+    "is_active":"..."
+}
+```
