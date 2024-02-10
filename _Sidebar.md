@@ -6,5 +6,3 @@
 * [Source Code](https://github.com/mdshahadothosen2001/SeeHouse)
 
 * [Run Service](https://github.com/mdshahadothosen2001/SeeHouse/blob/main/README.md)
-
-* [Access API](https://github.com/mdshahadothosen2001/SeeHouse/wiki/_api)
