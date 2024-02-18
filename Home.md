@@ -188,8 +188,8 @@ Can possible update one or two or all values.
 
 > # Product APIs Access:
 
-1. Product Category list API with GET Method : `localhost/product/category/`<br/>
-Retrieves a list of product categories for menu display. list.<br/>
+1. Product Category list API with GET Method : `localhost/api/v1/category/` <br/>
+Retrieves a list of product categories for menu display and others using. list.<br/>
 
 2. Product Subcategory list API with GET Method with category ID : `localhost/product/category/subcategory/`<br/>
 Retrieves a list of subcategories for a given category when a user clicks on it. <br/>
