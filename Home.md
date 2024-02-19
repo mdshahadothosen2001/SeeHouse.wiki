@@ -191,7 +191,7 @@ Can possible update one or two or all values.
 1. Product Category list API with GET Method : `localhost/api/v1/category/` <br/>
 Retrieves a list of product categories for menu display and others using. list.<br/>
 
-2. Product Subcategory list API with GET Method with category ID : `localhost/product/category/subcategory/`<br/>
+2. Product Subcategory list API with GET Method with category ID : `localhost/api/v1/subcategory/` <br/>
 Retrieves a list of subcategories for a given category when a user clicks on it. <br/>
 Must Required parameters: `category_id` .<br/>
 ```bash
@@ -200,7 +200,7 @@ Must Required parameters: `category_id` .<br/>
 }
 ```
 
-3. Product list API with GET Method with subcategory ID : `localhost/product/`<br/>
+3. Product list API with GET Method with subcategory ID : `localhost/api/v1/products/` <br/>
 Displays a list of products for everyone, authenticated or not, on the SeeHouse platform. <br/>
 Must Required parameters: `subcategory_id` .<br/>
 ```bash
@@ -208,7 +208,7 @@ Must Required parameters: `subcategory_id` .<br/>
     "subcategory_id":1
 }
 ```
-4. New Product creating API with POST Method : `localhost/product/create/`<br/>
+4. New Product creating API with POST Method : `localhost/api/v1/create/` <br/>
 Vendor can create new product for their shop with product detail. Vendor can write shop name and product subcategory using lower or upper case.<br/>
 Must Required parameters: `shop_name` , `product_name` , `product_code` , `subcategory_name` , `description` , `stock` , `price` .<br/>
 ```bash
@@ -222,7 +222,7 @@ Must Required parameters: `shop_name` , `product_name` , `product_code` , `subca
             "price":...
 }
 ```
-5. Product update API with PATCH Method with product ID : `localhost/product/update/`<br/>
+5. Product update API with PATCH Method with product ID : `localhost/api/v1/update/` <br/>
 Vendor update their shop product detail if needed. When product price is updated or stock is updated or rating is increased then vendor should change product detail with product id.<br/>
 Must Required parameters: `id`.<br/>
 Optional Required parameters: `description` , `stock` , `price` , `rating` , `is_active` .
