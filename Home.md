@@ -70,11 +70,4 @@ JWTs are stateless, meaning the server doesn't need to store session information
 ![Loading JWT authentication picture](https://github.com/mdshahadothosen2001/repo.db/blob/main/db/Base_User-Project-wiki-db/jwt-authentication.PNG)
 
 
-_**SeeHouse API Documentation**_
-
-_For more information and detailed documentation about SeeHouse APIs, please visit the sidebar._
-
-_If you have any questions, concerns, or feedback, please contact._
-
-_© 2024 SeeHouse. All rights reserved._
 
