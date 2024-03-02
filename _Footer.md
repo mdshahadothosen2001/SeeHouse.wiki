@@ -1,9 +1,9 @@
-_**See House API Documentation**_
+# See House API Documentation
 
-_For more information and detailed documentation about See House APIs, please visit the sidebar. _
+### For more information and detailed documentation about See House APIs, please visit the sidebar.
 
-_If you have any questions, concerns, or feedback, please contact._
+### If you have any questions, concerns, or feedback, please contact.
 
-_© 2024 See House. All rights reserved. _
+### © 2024 See House. All rights reserved.
 
-Thank You for reading.
+### Thank You for reading.
